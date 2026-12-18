@@ -1,13 +1,13 @@
 {
  "_meta": {
   "schema_version": "0.4",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "maintainer": "Pi Mono",
   "source": "bigline API（大航/領華）",
   "note": "4 間旅行社：大航/領華(3-4天) + 美味假期(廣東/廣西短線) + 深圳國旅(CITS)；支援出發地(香港/廣州/深圳)；17 團長線污染已清除；2026-09-23 移除 2 間非每日更新旅行社全部記錄；2026-09-22 大航/領華 url 改為該團 deep link（tour-group/{id}）",
   "agencies": {
    "大航假期": 213,
-   "領華旅遊": 384,
+   "領華旅遊": 389,
    "美味假期": 86,
    "深圳國旅": 290
   },
@@ -17,6 +17,65 @@
   "updated_by": "build_tours.py (bigline 大航/領華 re-scrape)"
  },
  "tours": [
+  {
+   "id": "DH-C36550",
+   "agency": "大航假期",
+   "tour_code": "C36550",
+   "name": "《冬末春初・櫻花溫泉》英德波羅 華南百萬櫻花園 賞櫻花海 全港獨家國際品牌【連州溫德姆溫泉度假酒店】約500呎露台溫泉泡池房 任浸山景溫泉純玩3天",
+   "destination": "中國",
+   "region": "廣東省",
+   "country": "中國",
+   "days": 3,
+   "transport": "巴士",
+   "months": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "departure_dates": [
+    "2027-01-11",
+    "2027-01-13",
+    "2027-01-17",
+    "2027-01-19",
+    "2027-01-21",
+    "2027-01-23",
+    "2027-01-25",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-02-13",
+    "2027-02-15",
+    "2027-02-20",
+    "2027-02-23",
+    "2027-03-07",
+    "2027-03-09",
+    "2027-03-10",
+    "2027-03-11",
+    "2027-03-12",
+    "2027-03-13"
+   ],
+   "price_hkd": 1509,
+   "guide_fee_included": false,
+   "shopping_free": true,
+   "star_level": 5,
+   "elderly_friendly": 4,
+   "scores": {
+    "price": 6.5,
+    "hotel": 9.0,
+    "attraction": 8.0,
+    "dining": 7.0,
+    "shopping_free": 10
+   },
+   "hotel": "冬末春初・櫻花溫泉",
+   "highlights": [],
+   "meals": [
+    "連州溫德姆溫泉度假酒店"
+   ],
+   "itinerary": [],
+   "url": "https://bigline.hk/tour-group/625096",
+   "updated": "2026-12-19",
+   "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
+  },
   {
    "id": "DH-HK10196",
    "agency": "大航假期",
@@ -50,7 +109,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/625042",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -94,7 +153,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/625029",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -140,7 +199,50 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/625020",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
+   "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
+  },
+  {
+   "id": "DH-C40003",
+   "agency": "大航假期",
+   "tour_code": "C40003",
+   "name": "【春節限定】玩轉至HIT熱點『廣東宋城千古情X順德長鹿休博園X高明盈香心動樂園X深圳恆遠海立方環遊城』 尊享全程國際品牌酒店 豪嘆酒店新春海鮮自助晚餐 保證入住獨立浴缸客房【深圳機場凱悅酒店】 純玩4天",
+   "destination": "深圳",
+   "region": "廣東省",
+   "country": "中國",
+   "days": 4,
+   "transport": "巴士",
+   "months": [
+    2
+   ],
+   "departure_dates": [
+    "2027-02-05",
+    "2027-02-06",
+    "2027-02-07",
+    "2027-02-09",
+    "2027-02-10"
+   ],
+   "price_hkd": 2209,
+   "guide_fee_included": false,
+   "shopping_free": true,
+   "star_level": 5,
+   "elderly_friendly": 4,
+   "scores": {
+    "price": 7.1,
+    "hotel": 9.0,
+    "attraction": 7.0,
+    "dining": 8.5,
+    "shopping_free": 10
+   },
+   "hotel": "豪嘆酒店新春海鮮自助晚餐 保證入住獨立",
+   "highlights": [],
+   "meals": [
+    "春節限定",
+    "深圳機場凱悅酒店"
+   ],
+   "itinerary": [],
+   "url": "https://bigline.hk/tour-group/625019",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -184,7 +286,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624958",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -244,7 +346,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624951",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -287,43 +389,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624939",
-   "updated": "2026-12-18",
-   "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
-  },
-  {
-   "id": "DH-C22513A",
-   "agency": "大航假期",
-   "tour_code": "C22513A",
-   "name": "【星級厨房】尋味百年嶺南隱世古宅《冬瓜盅一盅四味雙人套餐(免搭枱)》《清燉黑山羊+药膳蒸乳鸽》《祖傳豬腰養生老火湯》《地膽頭燉野生水鴨湯+位上原隻蒸大閘蟹》2026年8月全新開業·鬧市中心【佛山千燈湖城際酒店】純玩2天",
-   "destination": "佛山",
-   "region": "廣東省",
-   "country": "中國",
-   "days": 2,
-   "transport": "巴士",
-   "months": [
-    12
-   ],
-   "departure_dates": [],
-   "price_hkd": 809,
-   "guide_fee_included": false,
-   "shopping_free": true,
-   "star_level": 0,
-   "elderly_friendly": 5,
-   "scores": {
-    "price": 6.7,
-    "hotel": 6.0,
-    "attraction": 8.0,
-    "dining": 8.5,
-    "shopping_free": 10
-   },
-   "hotel": "冬瓜盅一盅四味雙人套餐(免搭枱)",
-   "highlights": [],
-   "meals": [
-    "佛山千燈湖城際酒店"
-   ],
-   "itinerary": [],
-   "url": "https://bigline.hk/tour-group/624930",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -359,7 +425,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624927",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -398,7 +464,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624926",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -434,7 +500,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624925",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -483,7 +549,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624924",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -537,7 +603,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624922",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -573,7 +639,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624914",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -626,7 +692,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624912",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -661,7 +727,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624906",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -703,7 +769,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624894",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -752,7 +818,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624881",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -795,7 +861,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624870",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -841,7 +907,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624868",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -881,7 +947,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624837",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -946,7 +1012,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624832",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -962,6 +1028,7 @@
    "months": [
     1,
     2,
+    3,
     4,
     12
    ],
@@ -1006,7 +1073,13 @@
     "2026-02-25",
     "2026-02-26",
     "2026-02-27",
-    "2026-02-28"
+    "2026-02-28",
+    "2026-03-18",
+    "2026-03-19",
+    "2026-03-20",
+    "2026-03-25",
+    "2026-03-26",
+    "2026-03-27"
    ],
    "price_hkd": 709,
    "guide_fee_included": false,
@@ -1027,7 +1100,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624827",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -1047,6 +1120,7 @@
     12
    ],
    "departure_dates": [
+    "2026-12-27",
     "2026-02-06",
     "2026-03-15",
     "2026-03-17",
@@ -1085,7 +1159,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624817",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -1142,7 +1216,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624797",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -1201,7 +1275,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624792",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -1243,7 +1317,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624787",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -1277,7 +1351,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624774",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -1314,7 +1388,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624773",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -1354,7 +1428,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624765",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -1425,7 +1499,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624750",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -1470,7 +1544,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624682",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -1489,6 +1563,7 @@
     12
    ],
    "departure_dates": [
+    "2026-01-13",
     "2026-01-18",
     "2026-01-24",
     "2026-01-26",
@@ -1515,7 +1590,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624672",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -1554,7 +1629,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624666",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -1588,7 +1663,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624664",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -1633,7 +1708,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624663",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -1681,7 +1756,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624661",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -1700,7 +1775,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
@@ -1723,6 +1797,7 @@
     "2026-01-20",
     "2026-01-21",
     "2026-01-22",
+    "2026-01-23",
     "2026-01-25",
     "2026-01-26",
     "2026-01-27"
@@ -1746,7 +1821,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624649",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -1765,8 +1840,7 @@
    "departure_dates": [
     "2027-02-06",
     "2027-02-07",
-    "2027-02-08",
-    "2027-02-09"
+    "2027-02-08"
    ],
    "price_hkd": 1809,
    "guide_fee_included": false,
@@ -1787,7 +1861,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624643",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -1832,7 +1906,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624637",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -1869,7 +1943,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624635",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -1887,7 +1961,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-27",
     "2026-12-28",
@@ -1926,7 +1999,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624628",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -1963,7 +2036,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624595",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -2000,7 +2073,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624585",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -2050,7 +2123,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624583",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -2107,7 +2180,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624578",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -2150,7 +2223,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624572",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -2193,7 +2266,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624565",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -2231,7 +2304,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624561",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -2250,7 +2323,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-27",
@@ -2280,7 +2352,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624552",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -2318,7 +2390,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624546",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -2360,7 +2432,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624545",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -2403,7 +2475,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624535",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -2453,7 +2525,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624517",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -2493,7 +2565,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624510",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -2537,7 +2609,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624508",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -2597,7 +2669,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624506",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -2617,7 +2689,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-24",
     "2026-12-26",
     "2026-12-29",
@@ -2643,6 +2714,7 @@
     "2026-01-26",
     "2026-01-27",
     "2026-01-28",
+    "2026-01-29",
     "2026-01-30",
     "2026-01-31"
    ],
@@ -2666,7 +2738,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624466",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -2707,7 +2779,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624455",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -2741,7 +2813,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624443",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -2780,7 +2852,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624434",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -2817,7 +2889,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624433",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -2868,7 +2940,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624430",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -2885,7 +2957,10 @@
     2
    ],
    "departure_dates": [
-    "2027-02-08"
+    "2027-02-05",
+    "2027-02-08",
+    "2027-02-09",
+    "2027-02-10"
    ],
    "price_hkd": 1809,
    "guide_fee_included": false,
@@ -2909,7 +2984,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624420",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -2950,7 +3025,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624416",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -3011,7 +3086,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624415",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -3052,7 +3127,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624414",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -3092,7 +3167,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624413",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -3171,7 +3246,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624404",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -3188,7 +3263,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-27",
@@ -3215,7 +3289,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624402",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -3249,7 +3323,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624398",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -3314,7 +3388,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624392",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -3378,7 +3452,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624372",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -3431,7 +3505,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624368",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -3484,7 +3558,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624344",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -3522,7 +3596,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624336",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -3543,7 +3617,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-24",
     "2026-12-26",
     "2026-12-28",
@@ -3581,7 +3654,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624322",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -3600,7 +3673,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-27",
@@ -3645,7 +3717,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624321",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -3704,7 +3776,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624311",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -3723,7 +3795,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-31"
    ],
    "price_hkd": 809,
@@ -3747,7 +3818,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624304",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -3767,7 +3838,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
@@ -3804,7 +3874,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624298",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -3840,7 +3910,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624284",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -3878,7 +3948,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624272",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -3894,11 +3964,9 @@
    "months": [
     2,
     3,
-    11,
-    12
+    11
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-02-24"
    ],
    "price_hkd": 1609,
@@ -3920,7 +3988,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624267",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -3938,7 +4006,8 @@
     12
    ],
    "departure_dates": [
-    "2026-12-31"
+    "2026-12-31",
+    "2026-01-01"
    ],
    "price_hkd": 809,
    "guide_fee_included": false,
@@ -3960,7 +4029,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624254",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -3981,14 +4050,12 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
-    "2026-01-01",
     "2026-01-04",
     "2026-01-05",
     "2026-01-07",
@@ -4045,7 +4112,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624248",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -4082,7 +4149,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624231",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -4122,7 +4189,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624214",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -4164,7 +4231,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624187",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -4200,7 +4267,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624180",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -4240,7 +4307,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624165",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -4285,7 +4352,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624157",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -4305,7 +4372,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-26",
     "2026-12-30",
     "2026-12-31",
@@ -4355,7 +4421,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624155",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -4393,7 +4459,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624152",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -4431,7 +4497,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624146",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -4469,7 +4535,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624144",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -4510,7 +4576,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624130",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -4549,7 +4615,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624121",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -4609,7 +4675,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624034",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -4663,7 +4729,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/624032",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -4713,7 +4779,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623936",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -4749,7 +4815,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623908",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -4790,7 +4856,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623882",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -4824,7 +4890,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623849",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -4845,6 +4911,7 @@
     "2026-12-26",
     "2026-12-28",
     "2026-12-31",
+    "2026-01-01",
     "2026-01-02"
    ],
    "price_hkd": 1809,
@@ -4868,7 +4935,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623848",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -4905,7 +4972,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623807",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -4946,7 +5013,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623806",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -4991,7 +5058,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623792",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5027,7 +5094,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623783",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5064,7 +5131,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623779",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5105,7 +5172,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623764",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5145,7 +5212,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623757",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5188,7 +5255,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623755",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5230,7 +5297,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623727",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5268,7 +5335,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623719",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5309,7 +5376,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623582",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5347,7 +5414,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623549",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5385,7 +5452,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623503",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5426,7 +5493,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623420",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5465,7 +5532,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623389",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5503,7 +5570,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623314",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5561,7 +5628,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623294",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5581,7 +5648,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
@@ -5594,7 +5660,6 @@
     "2026-01-14",
     "2026-01-15",
     "2026-01-16",
-    "2026-01-17",
     "2026-01-18",
     "2026-01-19",
     "2026-01-21",
@@ -5604,7 +5669,12 @@
     "2026-01-27",
     "2026-01-28",
     "2026-01-29",
-    "2026-01-30"
+    "2026-01-30",
+    "2026-02-06",
+    "2026-02-17",
+    "2026-02-19",
+    "2026-02-23",
+    "2026-02-25"
    ],
    "price_hkd": 1409,
    "guide_fee_included": false,
@@ -5626,7 +5696,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623266",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5662,7 +5732,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623264",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5699,7 +5769,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/623167",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5720,24 +5790,25 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-26",
-    "2026-12-30",
     "2026-12-31",
     "2026-01-01",
     "2026-01-02",
     "2026-01-03",
     "2026-01-05",
     "2026-01-09",
-    "2026-01-10",
     "2026-01-11",
+    "2026-01-12",
     "2026-01-13",
     "2026-01-14",
+    "2026-01-15",
     "2026-01-18",
     "2026-01-19",
     "2026-01-23",
     "2026-01-24",
     "2026-01-25",
+    "2026-01-28",
+    "2026-01-29",
     "2026-01-30",
     "2026-01-31",
     "2026-02-07",
@@ -5774,7 +5845,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/622835",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5811,7 +5882,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/622775",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5860,7 +5931,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/622537",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5880,7 +5951,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-30",
     "2026-12-31",
@@ -5921,7 +5991,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/622433",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5939,8 +6009,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
-    "2026-12-23",
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
@@ -5969,7 +6037,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/622360",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -5987,7 +6055,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
@@ -6015,7 +6082,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/622340",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -6050,7 +6117,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/622330",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -6090,7 +6157,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/622305",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -6131,7 +6198,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/622248",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -6174,7 +6241,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/622208",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -6211,7 +6278,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/622200",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -6251,7 +6318,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/622197",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -6288,7 +6355,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/622187",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -6334,7 +6401,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/622182",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -6351,9 +6418,7 @@
     3,
     12
    ],
-   "departure_dates": [
-    "2026-12-22"
-   ],
+   "departure_dates": [],
    "price_hkd": 809,
    "guide_fee_included": false,
    "shopping_free": true,
@@ -6376,7 +6441,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/622180",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -6416,7 +6481,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/622167",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -6434,7 +6499,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-29"
    ],
    "price_hkd": 1209,
@@ -6457,7 +6521,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/622162",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -6496,7 +6560,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/622157",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -6533,7 +6597,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/622025",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -6551,7 +6615,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-26",
     "2026-12-27",
@@ -6581,7 +6644,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/621978",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -6627,7 +6690,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/621958",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -6685,44 +6748,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/621955",
-   "updated": "2026-12-18",
-   "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
-  },
-  {
-   "id": "DH-C37091",
-   "agency": "大航假期",
-   "tour_code": "C37091",
-   "name": "【秋楓銀杏限定季】  感受4大秋色盛景嶺南最“杏”運之地《帽子峰銀杏》+廣東小香格里拉《紅葉世界紅楓》《粉黛亂子草&七彩格桑花田》隱世秘境 獨立私家户外觀景泡池別墅星空玻房 純玩3天",
-   "destination": "中國",
-   "region": "廣東省",
-   "country": "中國",
-   "days": 3,
-   "transport": "巴士",
-   "months": [
-    10,
-    12
-   ],
-   "departure_dates": [],
-   "price_hkd": 1209,
-   "guide_fee_included": false,
-   "shopping_free": true,
-   "star_level": 0,
-   "elderly_friendly": 4,
-   "scores": {
-    "price": 7.2,
-    "hotel": 6.0,
-    "attraction": 6.0,
-    "dining": 7.0,
-    "shopping_free": 10
-   },
-   "hotel": "帽子峰銀杏",
-   "highlights": [],
-   "meals": [
-    "秋楓銀杏限定季"
-   ],
-   "itinerary": [],
-   "url": "https://bigline.hk/tour-group/621929",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -6759,7 +6785,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/621864",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -6797,7 +6823,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/621750",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -6834,7 +6860,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/22018",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -6854,7 +6880,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-26",
     "2026-12-27",
     "2026-12-29",
@@ -6908,7 +6933,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/22017",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -6946,7 +6971,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/21971",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -6999,7 +7024,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/21967",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -7036,7 +7061,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/21895",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -7056,7 +7081,6 @@
     12
    ],
    "departure_dates": [
-    "2027-12-22",
     "2027-12-23",
     "2027-12-27",
     "2027-12-28",
@@ -7100,7 +7124,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/21884",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -7118,7 +7142,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-26",
     "2026-12-27",
@@ -7141,7 +7164,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/21841",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -7162,7 +7185,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-26",
     "2026-12-29",
     "2026-01-05",
@@ -7216,7 +7238,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/21654",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -7236,7 +7258,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-26",
     "2026-12-27",
@@ -7279,7 +7300,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/21574",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -7317,7 +7338,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/21568",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -7359,7 +7380,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/21545",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -7380,13 +7401,17 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-28",
     "2026-12-29",
+    "2026-01-06",
+    "2026-01-08",
+    "2026-01-10",
     "2026-01-11",
     "2026-01-12",
     "2026-01-17",
+    "2026-01-18",
     "2026-01-19",
+    "2026-01-21",
     "2026-01-22",
     "2026-01-24",
     "2026-01-25",
@@ -7397,10 +7422,13 @@
     "2026-02-01",
     "2026-02-02",
     "2026-02-14",
+    "2026-02-17",
     "2026-02-18",
     "2026-02-19",
     "2026-02-20",
+    "2026-02-24",
     "2026-02-25",
+    "2026-02-26",
     "2026-02-27",
     "2026-02-28"
    ],
@@ -7423,7 +7451,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/21465",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -7461,7 +7489,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/21427",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -7479,6 +7507,7 @@
     12
    ],
    "departure_dates": [
+    "2026-12-23",
     "2026-12-27",
     "2026-12-28"
    ],
@@ -7504,7 +7533,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/21418",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -7530,7 +7559,6 @@
     "2026-01-04",
     "2026-01-07",
     "2026-01-08",
-    "2026-01-10",
     "2026-01-11",
     "2026-01-16",
     "2026-01-21",
@@ -7571,7 +7599,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/21392",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -7590,7 +7618,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-23"
    ],
    "price_hkd": 809,
@@ -7614,7 +7641,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/21370",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -7653,7 +7680,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/21300",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -7688,7 +7715,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/21088",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -7726,7 +7753,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/21067",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -7763,7 +7790,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/21019",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -7784,7 +7811,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-27",
     "2026-12-28",
     "2026-12-30",
@@ -7818,7 +7844,9 @@
     "2026-02-15",
     "2026-02-17",
     "2026-02-18",
+    "2026-02-19",
     "2026-02-22",
+    "2026-02-24",
     "2026-02-25",
     "2026-02-26"
    ],
@@ -7841,7 +7869,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/20955",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -7878,7 +7906,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/20943",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -7928,7 +7956,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/20907",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -7951,7 +7979,8 @@
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-01-07"
    ],
    "price_hkd": 809,
    "guide_fee_included": false,
@@ -7972,7 +8001,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/20836",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -7992,15 +8021,17 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-27",
     "2026-12-28",
+    "2026-12-29",
     "2026-12-30",
     "2026-12-31",
     "2026-01-03",
     "2026-01-04",
     "2026-01-05",
+    "2026-01-10",
     "2026-01-11",
+    "2026-01-12",
     "2026-01-13",
     "2026-01-14",
     "2026-01-15",
@@ -8010,6 +8041,7 @@
     "2026-01-19",
     "2026-01-21",
     "2026-01-22",
+    "2026-01-23",
     "2026-01-24",
     "2026-01-27",
     "2026-01-28"
@@ -8033,7 +8065,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/20732",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -8072,7 +8104,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/20656",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -8117,7 +8149,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/20627",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -8157,7 +8189,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/20575",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -8200,7 +8232,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/20524",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -8220,14 +8252,20 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-24",
     "2026-12-27",
     "2026-12-28",
     "2026-12-31",
     "2026-01-02",
-    "2026-01-14",
+    "2026-01-13",
     "2026-01-18",
+    "2026-01-19",
+    "2026-01-20",
+    "2026-01-22",
+    "2026-01-24",
+    "2026-01-26",
+    "2026-01-27",
+    "2026-01-28",
     "2026-02-06",
     "2026-02-08",
     "2026-02-15",
@@ -8256,7 +8294,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/20441",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -8298,7 +8336,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/20317",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -8370,7 +8408,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/20289",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -8420,7 +8458,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/20251",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -8440,7 +8478,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-27",
     "2026-12-28",
@@ -8497,7 +8534,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/19989",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -8578,7 +8615,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/19805",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -8618,7 +8655,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/19665",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -8657,7 +8694,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/19339",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -8694,7 +8731,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/19285",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -8734,7 +8771,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/19045",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -8753,10 +8790,10 @@
     12
    ],
    "departure_dates": [
-    "2025-12-22",
     "2025-12-23",
     "2025-12-25",
-    "2025-12-26"
+    "2025-12-26",
+    "2025-12-27"
    ],
    "price_hkd": 1909,
    "guide_fee_included": false,
@@ -8778,7 +8815,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/18998",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -8815,7 +8852,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/18696",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -8853,7 +8890,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/18694",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -8900,7 +8937,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/18617",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -8965,7 +9002,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/18203",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -9013,7 +9050,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/17981",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -9058,7 +9095,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/17759",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -9121,7 +9158,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/17675",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -9161,7 +9198,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/17397",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -9201,7 +9238,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/17270",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -9270,7 +9307,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/16691",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -9312,7 +9349,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/16666",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -9353,7 +9390,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/16540",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -9367,6 +9404,7 @@
    "days": 2,
    "transport": "巴士",
    "months": [
+    1,
     2,
     3,
     10,
@@ -9374,6 +9412,7 @@
    ],
    "departure_dates": [
     "2025-12-27",
+    "2025-01-16",
     "2025-02-05"
    ],
    "price_hkd": 809,
@@ -9395,7 +9434,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/16437",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -9432,7 +9471,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/16314",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -9469,7 +9508,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/16249",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -9490,7 +9529,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-27",
     "2026-12-28",
@@ -9530,7 +9568,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/16246",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -9567,7 +9605,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/16158",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -9612,7 +9650,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/16058",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -9654,7 +9692,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/16045",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -9675,7 +9713,6 @@
     12
    ],
    "departure_dates": [
-    "2024-12-22",
     "2024-12-23",
     "2024-12-26",
     "2024-12-27",
@@ -9685,6 +9722,7 @@
     "2024-12-31",
     "2024-01-01",
     "2024-01-02",
+    "2024-01-03",
     "2024-01-04",
     "2024-01-05",
     "2024-01-06",
@@ -9731,7 +9769,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/15979",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -9751,7 +9789,6 @@
     12
    ],
    "departure_dates": [
-    "2025-12-22",
     "2025-12-25",
     "2025-12-28",
     "2025-12-29",
@@ -9798,7 +9835,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/15963",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -9837,7 +9874,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/14624",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -9852,18 +9889,36 @@
    "transport": "高鐵",
    "months": [
     1,
+    2,
     3,
     12
    ],
    "departure_dates": [
     "2025-12-26",
     "2025-12-27",
-    "2025-01-09",
+    "2025-01-10",
     "2025-01-15",
-    "2025-01-16",
+    "2025-01-28",
     "2025-01-29",
     "2025-01-30",
-    "2025-01-31"
+    "2025-01-31",
+    "2025-02-12",
+    "2025-02-13",
+    "2025-02-14",
+    "2025-02-17",
+    "2025-02-18",
+    "2025-02-19",
+    "2025-02-20",
+    "2025-02-21",
+    "2025-02-22",
+    "2025-02-24",
+    "2025-02-26",
+    "2025-02-27",
+    "2025-03-25",
+    "2025-03-26",
+    "2025-03-27",
+    "2025-03-28",
+    "2025-03-29"
    ],
    "price_hkd": 2209,
    "guide_fee_included": false,
@@ -9884,7 +9939,7 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/14100",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
   },
   {
@@ -9921,8 +9976,122 @@
    ],
    "itinerary": [],
    "url": "https://bigline.hk/tour-group/9040",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/dh-tour-guangdong.json"
+  },
+  {
+   "id": "LH-BA3023A",
+   "agency": "領華旅遊",
+   "tour_code": "BA3023A",
+   "name": "《🌸龍南春日花漾》南武當丹霞 鄉野金色花海 陽明心谷 桃花田園 騎樓老街 客家古村 純玩巴士3天",
+   "destination": "中國",
+   "region": "廣東省",
+   "country": "中國",
+   "days": 3,
+   "transport": "巴士",
+   "months": [
+    2,
+    3
+   ],
+   "departure_dates": [
+    "2027-02-24",
+    "2027-02-27",
+    "2027-03-13",
+    "2027-03-17"
+   ],
+   "price_hkd": 409,
+   "guide_fee_included": false,
+   "shopping_free": true,
+   "star_level": 0,
+   "elderly_friendly": 4,
+   "scores": {
+    "price": 9.0,
+    "hotel": 6.0,
+    "attraction": 7.0,
+    "dining": 7.0,
+    "shopping_free": 10
+   },
+   "hotel": "🌸龍南春日花漾",
+   "highlights": [],
+   "meals": [],
+   "itinerary": [],
+   "url": "https://sshl.hk/tour-group/625110",
+   "updated": "2026-12-19",
+   "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
+  },
+  {
+   "id": "LH-LD3201C",
+   "agency": "領華旅遊",
+   "tour_code": "LD3201C",
+   "name": "【春節限定】 首十位提升行政大床房 連住2晚東莞君濠酒店 歡唱KTV任打麻將 酒店海鮮自助晚餐 位上金湯小米鮑魚 純玩3天",
+   "destination": "東莞",
+   "region": "廣東省",
+   "country": "中國",
+   "days": 3,
+   "transport": "巴士",
+   "months": [
+    2
+   ],
+   "departure_dates": [],
+   "price_hkd": 249,
+   "guide_fee_included": false,
+   "shopping_free": true,
+   "star_level": 0,
+   "elderly_friendly": 4,
+   "scores": {
+    "price": 9.4,
+    "hotel": 6.0,
+    "attraction": 6.0,
+    "dining": 9.5,
+    "shopping_free": 10
+   },
+   "hotel": "",
+   "highlights": [],
+   "meals": [
+    "春節限定"
+   ],
+   "itinerary": [],
+   "url": "https://sshl.hk/tour-group/625084",
+   "updated": "2026-12-19",
+   "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
+  },
+  {
+   "id": "LH-LD3611",
+   "agency": "領華旅遊",
+   "tour_code": "LD3611",
+   "name": "【春節加班】一年一度潮汕特色民俗活動“賽大豬”邊食潮宴邊睇英歌舞表演 豪歎佛跳墻御品宴 純玩3天",
+   "destination": "中國",
+   "region": "廣東省",
+   "country": "中國",
+   "days": 3,
+   "transport": "巴士",
+   "months": [
+    2
+   ],
+   "departure_dates": [
+    "2027-02-12"
+   ],
+   "price_hkd": 709,
+   "guide_fee_included": false,
+   "shopping_free": true,
+   "star_level": 0,
+   "elderly_friendly": 4,
+   "scores": {
+    "price": 8.3,
+    "hotel": 6.0,
+    "attraction": 6.0,
+    "dining": 8.5,
+    "shopping_free": 10
+   },
+   "hotel": "",
+   "highlights": [],
+   "meals": [
+    "春節加班"
+   ],
+   "itinerary": [],
+   "url": "https://sshl.hk/tour-group/625069",
+   "updated": "2026-12-19",
+   "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
    "id": "LH-LG2263B",
@@ -9958,7 +10127,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/625050",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -9975,7 +10144,22 @@
     1,
     12
    ],
-   "departure_dates": [],
+   "departure_dates": [
+    "2026-12-27",
+    "2026-12-29",
+    "2026-12-31",
+    "2026-01-01",
+    "2026-01-02",
+    "2026-01-03",
+    "2026-01-06",
+    "2026-01-09",
+    "2026-01-12",
+    "2026-01-14",
+    "2026-01-16",
+    "2026-01-17",
+    "2026-01-22",
+    "2026-01-23"
+   ],
    "price_hkd": 109,
    "guide_fee_included": false,
    "shopping_free": false,
@@ -9995,7 +10179,45 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/625046",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
+   "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
+  },
+  {
+   "id": "LH-LD3610",
+   "agency": "領華旅遊",
+   "tour_code": "LD3610",
+   "name": "【春節加班】大年初三·非遺鬧新春「汶水塘捕魚節」「鏡花緣景區」賞春節限定歌舞表演 豪歎發財鴻運金豬宴 純玩3天",
+   "destination": "中國",
+   "region": "廣東省",
+   "country": "中國",
+   "days": 3,
+   "transport": "巴士",
+   "months": [
+    2
+   ],
+   "departure_dates": [
+    "2027-02-07"
+   ],
+   "price_hkd": 1209,
+   "guide_fee_included": false,
+   "shopping_free": true,
+   "star_level": 0,
+   "elderly_friendly": 4,
+   "scores": {
+    "price": 7.2,
+    "hotel": 6.0,
+    "attraction": 7.0,
+    "dining": 8.5,
+    "shopping_free": 10
+   },
+   "hotel": "",
+   "highlights": [],
+   "meals": [
+    "春節加班"
+   ],
+   "itinerary": [],
+   "url": "https://sshl.hk/tour-group/625043",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -10041,7 +10263,43 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/625022",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
+   "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
+  },
+  {
+   "id": "LH-LD3510",
+   "agency": "領華旅遊",
+   "tour_code": "LD3510",
+   "name": "【27年春節加班】連住2晚 5星享受 英德天樾王國酒店 觀賞春節城堡煙花秀 任浸特色喀斯特湯泉 連歎2晚 酒店海鮮自助晚餐 純玩3天",
+   "destination": "中國",
+   "region": "廣東省",
+   "country": "中國",
+   "days": 3,
+   "transport": "巴士",
+   "months": [
+    2
+   ],
+   "departure_dates": [],
+   "price_hkd": 1009,
+   "guide_fee_included": false,
+   "shopping_free": true,
+   "star_level": 5,
+   "elderly_friendly": 4,
+   "scores": {
+    "price": 7.6,
+    "hotel": 9.0,
+    "attraction": 6.0,
+    "dining": 8.5,
+    "shopping_free": 10
+   },
+   "hotel": "",
+   "highlights": [],
+   "meals": [
+    "27年春節加班"
+   ],
+   "itinerary": [],
+   "url": "https://sshl.hk/tour-group/625017",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -10081,7 +10339,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/625016",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -10127,7 +10385,51 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/625012",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
+   "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
+  },
+  {
+   "id": "LH-BA3018A",
+   "agency": "領華旅遊",
+   "tour_code": "BA3018A",
+   "name": "《江西踏春》【安遠·會昌·尋烏】金黃油菜花海 戲劇小鎮 畲族風情 漫山如雪李花 船遊漢仙湖 三標鄉桃花 純玩巴士3天",
+   "destination": "江西",
+   "region": "廣東省",
+   "country": "中國",
+   "days": 3,
+   "transport": "巴士",
+   "months": [
+    2,
+    3
+   ],
+   "departure_dates": [
+    "2027-02-19",
+    "2027-02-23",
+    "2027-02-26",
+    "2027-03-02",
+    "2027-03-05",
+    "2027-03-09"
+   ],
+   "price_hkd": 409,
+   "guide_fee_included": false,
+   "shopping_free": true,
+   "star_level": 0,
+   "elderly_friendly": 4,
+   "scores": {
+    "price": 9.0,
+    "hotel": 6.0,
+    "attraction": 8.0,
+    "dining": 7.0,
+    "shopping_free": 10
+   },
+   "hotel": "江西踏春",
+   "highlights": [],
+   "meals": [
+    "安遠·會昌·尋烏"
+   ],
+   "itinerary": [],
+   "url": "https://sshl.hk/tour-group/625009",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -10168,7 +10470,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/625008",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -10212,7 +10514,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/625007",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -10268,7 +10570,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/625006",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -10314,7 +10616,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/625005",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -10358,7 +10660,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/625004",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -10408,7 +10710,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/625003",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -10450,7 +10752,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624995",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -10471,7 +10773,6 @@
    "departure_dates": [
     "2026-12-22",
     "2026-12-27",
-    "2026-12-28",
     "2026-01-10",
     "2026-01-14",
     "2026-01-17",
@@ -10497,7 +10798,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624991",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -10538,7 +10839,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624990",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -10579,7 +10880,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624989",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -10599,7 +10900,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-21",
     "2026-12-22",
     "2026-12-30",
     "2026-01-04",
@@ -10625,7 +10925,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624988",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -10671,7 +10971,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624987",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -10690,14 +10990,14 @@
     12
    ],
    "departure_dates": [
-    "2026-12-21",
     "2026-12-23",
     "2026-12-31",
     "2026-01-05",
     "2026-01-09",
     "2026-01-13",
     "2026-01-16",
-    "2026-01-21"
+    "2026-01-21",
+    "2026-01-23"
    ],
    "price_hkd": 169,
    "guide_fee_included": false,
@@ -10718,7 +11018,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624986",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -10737,7 +11037,6 @@
     12
    ],
    "departure_dates": [
-    "2025-12-21",
     "2025-12-22",
     "2025-12-28",
     "2025-01-05",
@@ -10760,7 +11059,52 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624984",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
+   "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
+  },
+  {
+   "id": "LH-LE2361",
+   "agency": "領華旅遊",
+   "tour_code": "LE2361",
+   "name": "【掃年貨過新年】珠海迎春花市 洲際旗下珠海粵海假日酒店 歎酒店海鮮自助晚餐  賞花+皇家園林圓明新園 品珠海風情 純玩2天",
+   "destination": "珠海",
+   "region": "廣東省",
+   "country": "中國",
+   "days": 2,
+   "transport": "巴士",
+   "months": [
+    1,
+    2,
+    6,
+    12
+   ],
+   "departure_dates": [
+    "2026-01-27",
+    "2026-01-29",
+    "2026-01-30",
+    "2026-02-01",
+    "2026-02-03"
+   ],
+   "price_hkd": 409,
+   "guide_fee_included": false,
+   "shopping_free": true,
+   "star_level": 5,
+   "elderly_friendly": 5,
+   "scores": {
+    "price": 8.3,
+    "hotel": 9.0,
+    "attraction": 6.0,
+    "dining": 8.5,
+    "shopping_free": 10
+   },
+   "hotel": "",
+   "highlights": [],
+   "meals": [
+    "掃年貨過新年"
+   ],
+   "itinerary": [],
+   "url": "https://sshl.hk/tour-group/624981",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -10796,7 +11140,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624979",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -10814,7 +11158,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-27",
@@ -10841,7 +11184,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624967",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -10887,7 +11230,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624962",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -10935,7 +11278,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624948",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -10980,7 +11323,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624947",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11024,7 +11367,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624940",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11060,7 +11403,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624938",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11096,7 +11439,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624936",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11135,7 +11478,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624934",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11172,7 +11515,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624933",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11208,7 +11551,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624931",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11248,7 +11591,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624929",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11282,7 +11625,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624907",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11321,7 +11664,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624905",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11364,7 +11707,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624901",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11400,7 +11743,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624899",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11437,7 +11780,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624895",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11474,7 +11817,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624893",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11514,7 +11857,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624885",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11565,7 +11908,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624882",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11582,11 +11925,9 @@
     1,
     2,
     3,
-    11,
-    12
+    11
    ],
    "departure_dates": [
-    "2023-12-21",
     "2023-01-22",
     "2023-01-25",
     "2023-02-21",
@@ -11609,7 +11950,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624873",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11630,7 +11971,6 @@
     12
    ],
    "departure_dates": [
-    "2024-12-21",
     "2024-12-30",
     "2024-01-21",
     "2024-01-25",
@@ -11656,7 +11996,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624871",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11706,7 +12046,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624862",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11743,7 +12083,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624858",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11793,7 +12133,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624846",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11830,7 +12170,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624838",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11880,7 +12220,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624835",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11932,7 +12272,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624833",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -11974,7 +12314,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624831",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -12019,7 +12359,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624825",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -12062,7 +12402,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624820",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -12104,7 +12444,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624819",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -12143,7 +12483,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624811",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -12161,7 +12501,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-21",
     "2026-12-23",
     "2026-12-27",
     "2026-12-28",
@@ -12204,7 +12543,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624810",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -12243,7 +12582,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624783",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -12283,7 +12622,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624782",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -12325,7 +12664,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624779",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -12362,7 +12701,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624776",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -12398,7 +12737,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624756",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -12438,7 +12777,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624755",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -12466,6 +12805,7 @@
     "2026-01-10",
     "2026-01-11",
     "2026-01-14",
+    "2026-01-15",
     "2026-01-20",
     "2026-01-25",
     "2026-02-10"
@@ -12487,7 +12827,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624754",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -12522,7 +12862,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624747",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -12572,7 +12912,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624743",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -12615,7 +12955,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624730",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -12633,7 +12973,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-21",
     "2026-12-28",
     "2026-01-02",
     "2026-01-03",
@@ -12660,7 +12999,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624726",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -12697,7 +13036,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624724",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -12750,7 +13089,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624722",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -12768,7 +13107,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-27",
@@ -12797,7 +13135,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624712",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -12859,7 +13197,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624707",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -12908,7 +13246,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624678",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -12929,7 +13267,6 @@
     12
    ],
    "departure_dates": [
-    "2025-12-21",
     "2025-12-22",
     "2025-12-24",
     "2025-12-30",
@@ -12960,7 +13297,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624677",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13001,7 +13338,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624658",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13041,7 +13378,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624651",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13061,7 +13398,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-21",
     "2026-12-28",
     "2026-01-01",
     "2026-01-04",
@@ -13089,7 +13425,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624648",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13125,7 +13461,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624645",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13190,7 +13526,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624642",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13239,7 +13575,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624639",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13276,7 +13612,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624636",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13317,7 +13653,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624621",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13354,7 +13690,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624615",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13401,7 +13737,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624605",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13420,7 +13756,6 @@
     12
    ],
    "departure_dates": [
-    "2025-12-21",
     "2025-12-24",
     "2025-12-25",
     "2025-12-28",
@@ -13449,7 +13784,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624600",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13484,7 +13819,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624588",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13530,7 +13865,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624574",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13573,7 +13908,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624573",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13611,7 +13946,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624564",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13649,7 +13984,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624542",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13688,7 +14023,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624516",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13728,7 +14063,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624515",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13766,7 +14101,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624514",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13808,7 +14143,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624502",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13822,12 +14157,14 @@
    "days": 2,
    "transport": "巴士",
    "months": [
+    1,
     7,
     12
    ],
    "departure_dates": [
-    "2025-12-21",
-    "2025-12-30"
+    "2025-12-30",
+    "2025-12-31",
+    "2025-01-01"
    ],
    "price_hkd": 89,
    "guide_fee_included": false,
@@ -13848,7 +14185,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624491",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13888,7 +14225,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624483",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13927,7 +14264,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624478",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -13972,7 +14309,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624477",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14015,7 +14352,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624472",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14082,7 +14419,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624459",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14125,7 +14462,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624442",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14144,7 +14481,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-21",
     "2026-12-25"
    ],
    "price_hkd": 609,
@@ -14166,7 +14502,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624441",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14202,7 +14538,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624429",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14217,11 +14553,9 @@
    "transport": "巴士",
    "months": [
     2,
-    6,
-    12
+    6
    ],
    "departure_dates": [
-    "2023-12-21",
     "2023-02-05",
     "2023-02-06",
     "2023-02-07",
@@ -14246,7 +14580,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624418",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14290,7 +14624,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624417",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14327,7 +14661,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624390",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14364,7 +14698,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624353",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14383,7 +14717,6 @@
     12
    ],
    "departure_dates": [
-    "2025-12-21",
     "2025-12-31",
     "2025-01-01",
     "2025-01-05",
@@ -14412,7 +14745,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624352",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14449,7 +14782,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624309",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14495,7 +14828,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624305",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14531,7 +14864,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624300",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14550,7 +14883,6 @@
     12
    ],
    "departure_dates": [
-    "2025-12-21",
     "2025-12-23",
     "2025-12-28",
     "2025-12-31",
@@ -14584,7 +14916,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624296",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14619,7 +14951,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624295",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14639,7 +14971,6 @@
     12
    ],
    "departure_dates": [
-    "2025-12-21",
     "2025-12-30",
     "2025-01-11",
     "2025-01-15",
@@ -14666,7 +14997,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624289",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14702,7 +15033,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624277",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14753,7 +15084,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624260",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14802,7 +15133,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624249",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14820,7 +15151,6 @@
     12
    ],
    "departure_dates": [
-    "2025-12-21",
     "2025-12-28",
     "2025-12-29"
    ],
@@ -14841,7 +15171,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624246",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14887,7 +15217,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624243",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14925,7 +15255,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624239",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14968,7 +15298,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624228",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -14987,7 +15317,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-21",
     "2026-12-24",
     "2026-12-25",
     "2026-12-27",
@@ -15012,7 +15341,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624216",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15047,7 +15376,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624202",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15066,7 +15395,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-21",
     "2026-12-27"
    ],
    "price_hkd": 309,
@@ -15086,7 +15414,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624195",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15130,7 +15458,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624167",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15166,7 +15494,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624164",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15208,7 +15536,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624161",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15226,7 +15554,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-21",
     "2026-12-22"
    ],
    "price_hkd": 409,
@@ -15248,7 +15575,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624095",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15297,7 +15624,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624089",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15343,7 +15670,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624088",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15382,7 +15709,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624056",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15423,7 +15750,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624037",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15444,6 +15771,7 @@
    ],
    "departure_dates": [
     "2026-12-30",
+    "2026-01-05",
     "2026-01-07",
     "2026-01-12",
     "2026-01-16"
@@ -15465,7 +15793,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624003",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15484,7 +15812,6 @@
     12
    ],
    "departure_dates": [
-    "2025-12-21",
     "2025-12-30",
     "2025-12-31"
    ],
@@ -15507,7 +15834,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/624002",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15545,7 +15872,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623997",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15564,7 +15891,6 @@
     8
    ],
    "departure_dates": [
-    "2026-01-11",
     "2026-01-25",
     "2026-01-27",
     "2026-02-21",
@@ -15587,7 +15913,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623987",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15607,7 +15933,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-21",
     "2026-12-29",
     "2026-01-05",
     "2026-01-09",
@@ -15638,42 +15963,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623966",
-   "updated": "2026-12-18",
-   "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
-  },
-  {
-   "id": "LH-LC3598",
-   "agency": "領華旅遊",
-   "tour_code": "LC3598",
-   "name": "英德連住2晚  栖湖酒店 賞萬畝茶田 品甘香英紅 『親手體驗古法醃焗窯雞』 每位1份英德紅茶+農家絲苗米 抵玩3天",
-   "destination": "中國",
-   "region": "廣東省",
-   "country": "中國",
-   "days": 3,
-   "transport": "巴士",
-   "months": [
-    10,
-    12
-   ],
-   "departure_dates": [],
-   "price_hkd": 309,
-   "guide_fee_included": false,
-   "shopping_free": false,
-   "star_level": 0,
-   "elderly_friendly": 4,
-   "scores": {
-    "price": 9.3,
-    "hotel": 6.0,
-    "attraction": 7.0,
-    "dining": 7.0,
-    "shopping_free": 3
-   },
-   "hotel": "",
-   "highlights": [],
-   "meals": [],
-   "itinerary": [],
-   "url": "https://sshl.hk/tour-group/623954",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15714,7 +16004,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623938",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15763,7 +16053,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623922",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15798,7 +16088,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623919",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15817,7 +16107,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-21",
     "2026-12-28",
     "2026-12-29"
    ],
@@ -15838,7 +16127,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623918",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15873,7 +16162,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623917",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15912,7 +16201,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623914",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15955,7 +16244,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623910",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -15994,7 +16283,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623909",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16029,7 +16318,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623905",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16066,7 +16355,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623893",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16104,7 +16393,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623889",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16139,7 +16428,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623843",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16158,6 +16447,7 @@
    ],
    "departure_dates": [
     "2026-12-24",
+    "2026-12-25",
     "2026-01-01"
    ],
    "price_hkd": 1309,
@@ -16179,7 +16469,52 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623841",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
+   "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
+  },
+  {
+   "id": "LH-BA4038A",
+   "agency": "領華旅遊",
+   "tour_code": "BA4038A",
+   "name": "《贛州4城 雙花 雙丹霞》【於都·瑞金·石城·寧都】油菜花秘境・通天寨生命之根・翠微峰丹霞赤壁・風水古村 巴士純玩4天",
+   "destination": "贛州",
+   "region": "廣東省",
+   "country": "中國",
+   "days": 4,
+   "transport": "巴士",
+   "months": [
+    2,
+    3,
+    4
+   ],
+   "departure_dates": [
+    "2027-02-19",
+    "2027-02-26",
+    "2027-03-12",
+    "2027-03-19",
+    "2027-03-25",
+    "2027-04-09"
+   ],
+   "price_hkd": 709,
+   "guide_fee_included": false,
+   "shopping_free": true,
+   "star_level": 0,
+   "elderly_friendly": 4,
+   "scores": {
+    "price": 8.9,
+    "hotel": 6.0,
+    "attraction": 6.0,
+    "dining": 7.0,
+    "shopping_free": 10
+   },
+   "hotel": "贛州4城 雙花 雙丹霞",
+   "highlights": [],
+   "meals": [
+    "於都·瑞金·石城·寧都"
+   ],
+   "itinerary": [],
+   "url": "https://sshl.hk/tour-group/623838",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16228,7 +16563,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623830",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16272,7 +16607,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623814",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16312,7 +16647,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623773",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16355,7 +16690,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623769",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16399,7 +16734,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623760",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16440,7 +16775,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623759",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16458,7 +16793,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-21",
     "2026-12-25",
     "2026-12-31"
    ],
@@ -16481,7 +16815,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623741",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16525,7 +16859,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623732",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16567,7 +16901,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623729",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16611,7 +16945,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623721",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16632,6 +16966,7 @@
    "departure_dates": [
     "2026-01-01",
     "2026-01-09",
+    "2026-01-12",
     "2026-01-19",
     "2026-01-30",
     "2026-02-14",
@@ -16656,7 +16991,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623589",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16674,7 +17009,6 @@
     2
    ],
    "departure_dates": [
-    "2026-01-09",
     "2026-01-19",
     "2026-01-22",
     "2026-02-19",
@@ -16699,7 +17033,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623588",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16745,7 +17079,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623566",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16784,7 +17118,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623519",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16820,7 +17154,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623498",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16856,7 +17190,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623412",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16892,7 +17226,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623320",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16937,7 +17271,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623291",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -16979,7 +17313,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623280",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17015,7 +17349,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623273",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17056,7 +17390,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623222",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17098,7 +17432,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623216",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17135,7 +17469,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623212",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17172,7 +17506,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623184",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17213,7 +17547,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623164",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17248,7 +17582,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623142",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17288,7 +17622,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/623027",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17325,7 +17659,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622969",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17375,7 +17709,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622929",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17394,7 +17728,6 @@
     12
    ],
    "departure_dates": [
-    "2025-12-21",
     "2025-12-23",
     "2025-12-29",
     "2025-12-31"
@@ -17418,7 +17751,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622923",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17460,7 +17793,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622912",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17479,7 +17812,6 @@
     12
    ],
    "departure_dates": [
-    "2024-12-21",
     "2024-12-23",
     "2024-12-31"
    ],
@@ -17502,7 +17834,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622905",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17517,13 +17849,21 @@
    "transport": "巴士",
    "months": [
     1,
+    2,
+    3,
     12
    ],
    "departure_dates": [
     "2026-12-22",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-01-11",
+    "2026-01-21",
+    "2026-02-18",
+    "2026-02-22",
+    "2026-03-11",
+    "2026-03-21"
    ],
    "price_hkd": 69,
    "guide_fee_included": false,
@@ -17542,7 +17882,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622840",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17585,7 +17925,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622833",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17622,7 +17962,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622630",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17645,7 +17985,6 @@
     "2025-12-23",
     "2025-12-31",
     "2025-01-02",
-    "2025-01-08",
     "2025-01-09",
     "2025-01-23",
     "2025-01-30",
@@ -17673,7 +18012,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622596",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17712,7 +18051,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622527",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17754,7 +18093,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622505",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17789,7 +18128,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622504",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17807,7 +18146,6 @@
     12
    ],
    "departure_dates": [
-    "2024-12-21",
     "2024-12-28",
     "2024-12-31"
    ],
@@ -17830,7 +18168,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622489",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17865,7 +18203,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622478",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17902,7 +18240,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622457",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -17953,7 +18291,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622455",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18024,7 +18362,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622402",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18061,7 +18399,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622385",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18099,7 +18437,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622372",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18136,7 +18474,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622363",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18150,6 +18488,7 @@
    "days": 1,
    "transport": "巴士",
    "months": [
+    1,
     2,
     9,
     12
@@ -18157,7 +18496,8 @@
    "departure_dates": [
     "2025-12-22",
     "2025-12-29",
-    "2025-12-31"
+    "2025-12-31",
+    "2025-01-07"
    ],
    "price_hkd": 59,
    "guide_fee_included": true,
@@ -18178,7 +18518,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622350",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18225,7 +18565,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622346",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18260,7 +18600,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622318",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18304,7 +18644,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622310",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18339,7 +18679,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622302",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18376,7 +18716,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622216",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18413,7 +18753,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622204",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18433,7 +18773,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-21",
     "2026-12-25",
     "2026-12-31",
     "2026-01-20"
@@ -18457,7 +18796,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622143",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18494,7 +18833,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622053",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18555,7 +18894,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/622003",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18599,7 +18938,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/621989",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18639,7 +18978,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/621982",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18658,7 +18997,6 @@
     12
    ],
    "departure_dates": [
-    "2023-12-21",
     "2023-12-31"
    ],
    "price_hkd": 609,
@@ -18680,7 +19018,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/621872",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18717,7 +19055,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/621866",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18735,13 +19073,13 @@
     12
    ],
    "departure_dates": [],
-   "price_hkd": 309,
+   "price_hkd": 339,
    "guide_fee_included": false,
    "shopping_free": true,
    "star_level": 0,
    "elderly_friendly": 5,
    "scores": {
-    "price": 8.7,
+    "price": 8.5,
     "hotel": 6.0,
     "attraction": 7.0,
     "dining": 8.5,
@@ -18754,7 +19092,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/621857",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18789,7 +19127,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/621810",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18809,7 +19147,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-21",
     "2026-12-23",
     "2026-12-24",
     "2026-12-26",
@@ -18837,7 +19174,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/621748",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18883,7 +19220,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/621732",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18920,7 +19257,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/621714",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18957,7 +19294,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/22012",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -18994,7 +19331,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21994",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19031,7 +19368,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21980",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19070,7 +19407,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21977",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19113,44 +19450,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21964",
-   "updated": "2026-12-18",
-   "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
-  },
-  {
-   "id": "LH-LC3673",
-   "agency": "領華旅遊",
-   "tour_code": "LC3673",
-   "name": "【香港西九龍往返】兩晚全港獨家酒店(揭陽榕江+三潮溫泉小鎮) 星級酒店海鮮自助+泡池房+重本包入場《大潮歸來》 純玩3天",
-   "destination": "揭陽",
-   "region": "廣東省",
-   "country": "中國",
-   "days": 3,
-   "transport": "高鐵",
-   "months": [
-    4,
-    12
-   ],
-   "departure_dates": [],
-   "price_hkd": 1309,
-   "guide_fee_included": false,
-   "shopping_free": true,
-   "star_level": 0,
-   "elderly_friendly": 4,
-   "scores": {
-    "price": 6.9,
-    "hotel": 6.0,
-    "attraction": 8.0,
-    "dining": 8.5,
-    "shopping_free": 10
-   },
-   "hotel": "大潮歸來",
-   "highlights": [],
-   "meals": [
-    "香港西九龍往返"
-   ],
-   "itinerary": [],
-   "url": "https://sshl.hk/tour-group/21950",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19187,7 +19487,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21904",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19224,7 +19524,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21903",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19263,7 +19563,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21890",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19286,9 +19586,7 @@
    "departure_dates": [
     "2026-12-25",
     "2026-12-29",
-    "2026-01-01",
     "2026-01-06",
-    "2026-01-09",
     "2026-01-13",
     "2026-01-16",
     "2026-02-20"
@@ -19312,7 +19610,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21875",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19349,7 +19647,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21867",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19388,7 +19686,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21865",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19440,7 +19738,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21863",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19485,7 +19783,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21862",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19522,7 +19820,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21848",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19559,7 +19857,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21847",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19609,7 +19907,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21845",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19646,7 +19944,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21824",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19683,7 +19981,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21795",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19698,11 +19996,9 @@
    "transport": "巴士",
    "months": [
     1,
-    2,
-    12
+    2
    ],
    "departure_dates": [
-    "2025-12-21",
     "2025-01-02",
     "2025-01-16",
     "2025-01-25",
@@ -19730,7 +20026,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21794",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19803,7 +20099,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21789",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19823,7 +20119,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-21",
     "2026-12-24",
     "2026-12-26",
     "2026-12-29",
@@ -19847,7 +20142,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21788",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19867,13 +20162,13 @@
    "departure_dates": [
     "2025-12-27"
    ],
-   "price_hkd": 409,
+   "price_hkd": 479,
    "guide_fee_included": false,
    "shopping_free": true,
    "star_level": 5,
    "elderly_friendly": 5,
    "scores": {
-    "price": 8.3,
+    "price": 8.0,
     "hotel": 9.0,
     "attraction": 6.0,
     "dining": 8.5,
@@ -19886,7 +20181,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21787",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19930,7 +20225,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21737",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19971,7 +20266,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21735",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -19993,7 +20288,6 @@
     "2023-12-22",
     "2023-12-29",
     "2023-12-31",
-    "2023-01-01",
     "2023-01-11"
    ],
    "price_hkd": 59,
@@ -20015,7 +20309,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21734",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -20057,7 +20351,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21733",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -20103,7 +20397,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21692",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -20142,7 +20436,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21691",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -20184,44 +20478,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21623",
-   "updated": "2026-12-18",
-   "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
-  },
-  {
-   "id": "LH-DB4066",
-   "agency": "領華旅遊",
-   "tour_code": "DB4066",
-   "name": "【醉美秋色 粵湘聯遊】湖南 不用爬的山《莽山·五指峰》 “中國銀杏之鄉”韶關帽子峰 安排一晚入住汝城福泉湯谷溫泉酒店 深圳北高鐵往返 純玩4天遊",
-   "destination": "深圳",
-   "region": "廣東省",
-   "country": "中國",
-   "days": 4,
-   "transport": "高鐵",
-   "months": [
-    6,
-    12
-   ],
-   "departure_dates": [],
-   "price_hkd": 1709,
-   "guide_fee_included": false,
-   "shopping_free": true,
-   "star_level": 0,
-   "elderly_friendly": 4,
-   "scores": {
-    "price": 7.7,
-    "hotel": 6.0,
-    "attraction": 8.0,
-    "dining": 7.0,
-    "shopping_free": 10
-   },
-   "hotel": "莽山·五指峰",
-   "highlights": [],
-   "meals": [
-    "醉美秋色 粵湘聯遊"
-   ],
-   "itinerary": [],
-   "url": "https://sshl.hk/tour-group/21619",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -20258,7 +20515,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21584",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -20304,7 +20561,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21583",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -20344,7 +20601,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21556",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -20398,7 +20655,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21540",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -20441,7 +20698,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21527",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -20481,7 +20738,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21384",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -20554,7 +20811,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21319",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -20589,7 +20846,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21314",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -20630,7 +20887,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21306",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -20677,7 +20934,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21262",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -20715,7 +20972,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21148",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -20768,7 +21025,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/21126",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -20817,7 +21074,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20949",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -20859,7 +21116,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20921",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -20903,7 +21160,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20870",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -20950,7 +21207,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20869",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21019,7 +21276,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20827",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21064,7 +21321,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20812",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21104,7 +21361,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20802",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21141,7 +21398,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20751",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21184,7 +21441,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20741",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21222,7 +21479,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20698",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21266,7 +21523,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20598",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21285,7 +21542,6 @@
     12
    ],
    "departure_dates": [
-    "2025-12-24",
     "2025-12-31",
     "2025-01-12",
     "2025-01-20",
@@ -21314,7 +21570,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20595",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21333,7 +21589,6 @@
     12
    ],
    "departure_dates": [
-    "2025-12-21",
     "2025-12-29"
    ],
    "price_hkd": 409,
@@ -21355,7 +21610,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20594",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21402,7 +21657,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20593",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21447,7 +21702,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20592",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21494,7 +21749,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20591",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21540,7 +21795,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20590",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21584,7 +21839,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20589",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21629,7 +21884,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20586",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21646,9 +21901,7 @@
     11,
     12
    ],
-   "departure_dates": [
-    "2025-12-21"
-   ],
+   "departure_dates": [],
    "price_hkd": 539,
    "guide_fee_included": false,
    "shopping_free": true,
@@ -21666,7 +21919,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20584",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21719,7 +21972,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20583",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21756,7 +22009,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20582",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21796,7 +22049,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20520",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21816,7 +22069,6 @@
     12
    ],
    "departure_dates": [
-    "2024-12-21",
     "2024-12-31",
     "2024-01-01",
     "2024-01-10",
@@ -21842,7 +22094,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20518",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21877,7 +22129,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20511",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21917,7 +22169,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20500",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21961,7 +22213,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20493",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -21998,7 +22250,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20464",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22045,7 +22297,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20461",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22082,7 +22334,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20447",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22121,7 +22373,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20446",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22140,7 +22392,6 @@
     12
    ],
    "departure_dates": [
-    "2025-12-21",
     "2025-12-25",
     "2025-12-28",
     "2025-12-31"
@@ -22164,7 +22415,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20444",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22238,7 +22489,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20433",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22253,11 +22504,9 @@
    "transport": "巴士",
    "months": [
     1,
-    4,
-    12
+    4
    ],
    "departure_dates": [
-    "2025-12-21",
     "2025-01-24"
    ],
    "price_hkd": 409,
@@ -22279,7 +22528,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20431",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22318,7 +22567,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20430",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22358,7 +22607,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20427",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22376,6 +22625,7 @@
     2
    ],
    "departure_dates": [
+    "2026-01-07",
     "2026-02-10",
     "2026-02-20"
    ],
@@ -22396,7 +22646,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20420",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22434,7 +22684,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20415",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22506,7 +22756,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20407",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22543,7 +22793,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20391",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22587,7 +22837,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20389",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22606,7 +22856,6 @@
     12
    ],
    "departure_dates": [
-    "2025-12-21",
     "2025-12-28",
     "2025-12-30",
     "2025-12-31"
@@ -22630,7 +22879,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20388",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22672,7 +22921,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20377",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22715,7 +22964,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20373",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22738,7 +22987,6 @@
     "2023-12-25",
     "2023-01-02",
     "2023-01-08",
-    "2023-01-15",
     "2023-01-16",
     "2023-01-19",
     "2023-01-22",
@@ -22766,7 +23014,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20330",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22807,7 +23055,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20321",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22847,7 +23095,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20311",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22882,7 +23130,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20309",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22917,7 +23165,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/20030",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22954,7 +23202,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/19851",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -22973,7 +23221,6 @@
     12
    ],
    "departure_dates": [
-    "2025-12-21",
     "2025-12-22",
     "2025-12-29",
     "2025-12-31"
@@ -22997,7 +23244,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/19849",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23039,7 +23286,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/19847",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23060,6 +23307,7 @@
    ],
    "departure_dates": [
     "2025-12-22",
+    "2025-12-30",
     "2025-01-12"
    ],
    "price_hkd": 79,
@@ -23081,7 +23329,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/19846",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23123,7 +23371,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/19845",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23165,7 +23413,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/19844",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23207,7 +23455,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/19841",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23227,7 +23475,11 @@
    ],
    "departure_dates": [
     "2023-01-05",
-    "2023-01-08"
+    "2023-01-07",
+    "2023-01-08",
+    "2023-01-12",
+    "2023-01-13",
+    "2023-01-20"
    ],
    "price_hkd": 49,
    "guide_fee_included": true,
@@ -23248,7 +23500,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/19838",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23289,7 +23541,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/19837",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23331,7 +23583,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/19836",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23373,7 +23625,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/19708",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23412,7 +23664,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/19647",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23431,7 +23683,6 @@
     12
    ],
    "departure_dates": [
-    "2026-12-21",
     "2026-12-22",
     "2026-01-06",
     "2026-01-15",
@@ -23456,7 +23707,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/19587",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23499,7 +23750,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/19544",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23536,7 +23787,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/19409",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23571,7 +23822,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/19379",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23586,15 +23837,16 @@
    "transport": "巴士",
    "months": [
     1,
+    2,
     3,
     6,
     12
    ],
    "departure_dates": [
     "2025-12-22",
-    "2025-12-26",
     "2025-01-05",
-    "2025-01-13"
+    "2025-01-13",
+    "2025-02-03"
    ],
    "price_hkd": 209,
    "guide_fee_included": false,
@@ -23615,7 +23867,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/18830",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23652,7 +23904,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/18817",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23671,7 +23923,6 @@
     12
    ],
    "departure_dates": [
-    "2024-12-21",
     "2024-12-26"
    ],
    "price_hkd": 609,
@@ -23693,7 +23944,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/18676",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23737,7 +23988,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/18400",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23807,7 +24058,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/18362",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23844,7 +24095,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/18324",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23892,7 +24143,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/18251",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23909,11 +24160,9 @@
     1,
     2,
     3,
-    10,
-    12
+    10
    ],
    "departure_dates": [
-    "2025-12-21",
     "2025-01-09",
     "2025-01-21",
     "2025-01-30",
@@ -23941,7 +24190,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/18034",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -23957,11 +24206,9 @@
    "months": [
     1,
     2,
-    11,
-    12
+    11
    ],
    "departure_dates": [
-    "2023-12-21",
     "2023-01-12",
     "2023-01-22",
     "2023-01-25",
@@ -23988,7 +24235,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/17985",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24008,7 +24255,6 @@
     12
    ],
    "departure_dates": [
-    "2025-12-21",
     "2025-12-29",
     "2025-01-18"
    ],
@@ -24031,7 +24277,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/17888",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24053,6 +24299,7 @@
    "departure_dates": [
     "2025-12-29",
     "2025-12-31",
+    "2025-01-04",
     "2025-01-05",
     "2025-01-16",
     "2025-01-17",
@@ -24078,7 +24325,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/17871",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24095,9 +24342,7 @@
     2,
     12
    ],
-   "departure_dates": [
-    "2025-12-21"
-   ],
+   "departure_dates": [],
    "price_hkd": 309,
    "guide_fee_included": false,
    "shopping_free": true,
@@ -24115,7 +24360,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/17808",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24162,7 +24407,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/17609",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24216,7 +24461,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/17375",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24251,7 +24496,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/17246",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24288,7 +24533,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/17165",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24325,7 +24570,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/17096",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24374,7 +24619,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/16966",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24411,7 +24656,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/16959",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24455,7 +24700,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/16718",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24495,7 +24740,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/16342",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24537,7 +24782,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/16187",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24556,7 +24801,6 @@
     12
    ],
    "departure_dates": [
-    "2025-12-21",
     "2025-12-24",
     "2025-12-26"
    ],
@@ -24579,7 +24823,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/15787",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24621,7 +24865,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/15761",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24658,7 +24902,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/15623",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24695,7 +24939,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/15621",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24739,7 +24983,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/15601",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24779,7 +25023,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/15055",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24852,7 +25096,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/14994",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24889,7 +25133,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/14925",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24932,7 +25176,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/14719",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -24947,9 +25191,16 @@
    "transport": "巴士",
    "months": [
     2,
+    3,
     5
    ],
-   "departure_dates": [],
+   "departure_dates": [
+    "2027-02-19",
+    "2027-02-26",
+    "2027-03-12",
+    "2027-03-19",
+    "2027-03-26"
+   ],
    "price_hkd": 409,
    "guide_fee_included": false,
    "shopping_free": true,
@@ -24969,7 +25220,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/14371",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -25007,7 +25258,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/14328",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -25075,7 +25326,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/14246",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -25115,7 +25366,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/13385",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -25153,7 +25404,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/13335",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -25196,7 +25447,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/13220",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -25231,7 +25482,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/13210",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -25304,7 +25555,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/12945",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -25341,7 +25592,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/12936",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -25415,7 +25666,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/12764",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -25489,7 +25740,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/12653",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -25524,7 +25775,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/12243",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -25561,7 +25812,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/12217",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -25604,7 +25855,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/11880",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -25641,7 +25892,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/11644",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -25683,7 +25934,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/11614",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -25723,7 +25974,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/11419",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -25758,7 +26009,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/11273",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -25795,7 +26046,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/11099",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -25832,7 +26083,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/11013",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -25875,7 +26126,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/10984",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -25951,7 +26202,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/10973",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -25988,7 +26239,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/10949",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -26023,7 +26274,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/10624",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -26059,7 +26310,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/10557",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -26096,7 +26347,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/10389",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -26135,7 +26386,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/9517",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -26172,7 +26423,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/9329",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -26219,7 +26470,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/9277",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -26267,7 +26518,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/8837",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -26320,7 +26571,7 @@
    ],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/8732",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
@@ -26355,7 +26606,7 @@
    "meals": [],
    "itinerary": [],
    "url": "https://sshl.hk/tour-group/8042",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source_file": "09-實用成果/02-Tours/raw/bigline/lh-tour-guangdong.json"
   },
   {
